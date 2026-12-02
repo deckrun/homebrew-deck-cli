@@ -5,21 +5,21 @@
 class Deck < Formula
   desc "Simplify Deployments, maximize productivity."
   homepage "https://deckrun.com/"
-  version "2.2.1"
+  version "2.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/deckrun/deck-cli/releases/download/v2.2.1/deck_Darwin_x86_64.tar.gz"
-      sha256 "9ea915dd0eccdec2d961e3b6f09a60f7b2ae0b35dc4bfd664f2428ac0d2e3106"
+      url "https://github.com/deckrun/deck-cli/releases/download/v2.3.0/deck_Darwin_x86_64.tar.gz"
+      sha256 "8d893f7d200734ce8bc6221576dc8adfc5db439afcd6d309656e56fde1e2fe1c"
 
       define_method(:install) do
         bin.install "deck"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/deckrun/deck-cli/releases/download/v2.2.1/deck_Darwin_arm64.tar.gz"
-      sha256 "6085b17585e620f1be3ec184a346ea6f41e6de8730b27ca3172a61b581aa9a5f"
+      url "https://github.com/deckrun/deck-cli/releases/download/v2.3.0/deck_Darwin_arm64.tar.gz"
+      sha256 "f88d4771756a780b33b57a091e33d01a810a3712bf71770b678995029b2fe048"
 
       define_method(:install) do
         bin.install "deck"
@@ -29,15 +29,15 @@ class Deck < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deckrun/deck-cli/releases/download/v2.2.1/deck_Linux_x86_64.tar.gz"
-      sha256 "7ebc0c0e35106ce89aa7fdd19dee68393723306ac115722c583b1c893e7ec0de"
+      url "https://github.com/deckrun/deck-cli/releases/download/v2.3.0/deck_Linux_x86_64.tar.gz"
+      sha256 "3d077550692e9ddc7e9f5b41c93d09973a5fbdb89323431e1ba366d12f1feca5"
       define_method(:install) do
         bin.install "deck"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deckrun/deck-cli/releases/download/v2.2.1/deck_Linux_arm64.tar.gz"
-      sha256 "d316322cede7b8fd4f8a02932c2c8aea6b51c3f4da8382d8d05006f4628cd3f4"
+      url "https://github.com/deckrun/deck-cli/releases/download/v2.3.0/deck_Linux_arm64.tar.gz"
+      sha256 "89df351f687ab9dd9fa0134ce32729ffcae2045db26cc607d40dad03355d38f3"
       define_method(:install) do
         bin.install "deck"
       end
